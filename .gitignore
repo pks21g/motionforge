@@ -1,10 +1,65 @@
+
+# Python environment
 venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
 __pycache__/
 *.py[cod]
-.DS_Store
-.env
-models/
-input/*
-output/*
-temp/*
+*$py.class
+
+# Testing
 .pytest_cache/
+.coverage
+htmlcov/
+
+# AI models and downloaded weights
+models/*
+!models/.gitkeep
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.gguf
+*.bin
+
+# User uploads
+input/*
+!input/.gitkeep
+
+# Generated output
+output/*
+!output/.gitkeep
+
+# Temporary processing files
+temp/*
+!temp/.gitkeep
+
+# Media files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.aac
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# IDE settings
+.idea/
+.vscode/
+
