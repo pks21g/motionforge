@@ -1,0 +1,26 @@
+application:
+  name: MotionForge
+  version: 0.1.0
+
+device:
+  preferred: mps
+  fallback: cpu
+
+video:
+  format: mp4
+  resolution: 720p
+  fps: 24
+
+audio:
+  preserve_original: true
+
+animation:
+  human: true
+  objects: true
+  prompt_based: true
+  audio_reactive: true
+  automatic_ai: true
+
+processing:
+  batch_size: 1
+  sequential_models: true

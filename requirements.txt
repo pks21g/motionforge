@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+gradio
+pillow
+numpy
+librosa
+soundfile
+pyyaml
+pytest
